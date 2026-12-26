@@ -1,0 +1,26 @@
+RDNative, a graphics driver for AMD RDNA1 cards
+Copyright (C) 2026 SonicRaT (https://github.com/SonicRaT)
+
+RDNative is free to use, but it is not open source. Its terms are in LICENSE.txt.
+
+What is in this package
+  Work by SonicRaT           d3d12.dll, dxgi.dll and d3d11.dll beside the game; in the folder RDNative:
+                             rdnative-check.exe, vulkan-1.dll, amdxc64.dll
+  Built from both            RDNative\vulkan_radeon.dll: Mesa 3D, its Windows backend and DirectMesh, with changes and
+                             additions by SonicRaT
+  Third-party, not changed   RDNative\d3d12.dll, RDNative\d3d12core.dll (vkd3d-proton)
+                             RDNative\dxgi.dll, RDNative\d3d11.dll (DXVK)
+The third-party software remains the copyright of its authors. Our thanks to them. See THIRD-PARTY-NOTICES.txt.
+
+What is not in this package
+  The AMD display driver. RDNative needs the one that is installed on the PC, and does not change it.
+  Any game. We claim no right in any game, its name, trademarks, code or content; those belong to their owners.
+
+RDNative is a project of its own. Programs that use it, LumeGX among them, are separate works under their own licences.
+
+Trademarks
+  RDNative is an independent project. It is not made, sponsored or endorsed by AMD, Microsoft, the Khronos Group, Valve
+  or any game's developer or publisher.
+  AMD, Radeon and RDNA are trademarks of Advanced Micro Devices, Inc. Windows, Direct3D and DirectX are trademarks of
+  Microsoft Corporation. Vulkan is a trademark of the Khronos Group Inc. Other names belong to their owners. They are
+  used here only to say what RDNative works with.

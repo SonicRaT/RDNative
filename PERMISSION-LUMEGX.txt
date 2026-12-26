@@ -1,0 +1,8 @@
+PERMISSION FOR LUMEGX'S LAUNCHER
+
+Copyright (C) 2026 SonicRaT (https://github.com/SonicRaT)
+Given on 25 December 2026. It adds to LICENSE.txt of RDNative (section 3e).
+
+SonicRaT permits the launcher in the official releases of LumeGX (https://github.com/gabztoo/LumeGX-RDNA1) to download
+RDNative, unchanged and together with its licence, from RDNative's official release page, to install it for players who
+choose it, and to remove it again. This does not extend to forks, mirrors or bundling.

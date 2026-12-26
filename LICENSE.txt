@@ -1,0 +1,44 @@
+RDNATIVE LICENCE, version 1.0
+
+Copyright (C) 2026 SonicRaT (https://github.com/SonicRaT). All rights reserved.
+
+RDNative is free to use, but it is not open source.
+
+1. WHAT THIS LICENCE COVERS
+   "RDNative" means the original work by SonicRaT in this package: the program code, the changes to other people's
+   code, the documentation, and the program files built from them.
+   It does not cover the software of other people, whether it is a file of its own or built into one of our files.
+   That software is listed in THIRD-PARTY-NOTICES.txt and stays under its own licences.
+
+2. WHAT YOU MAY DO
+   You may install RDNative and use it, free of charge, on any number of PCs. You may publish pictures, videos,
+   reviews and measurements made with it.
+
+3. WHAT YOU MAY NOT DO without written permission from SonicRaT
+   a. pass on, upload, mirror, sell, rent or bundle RDNative. Link to the official download page instead;
+   b. pass on a changed version of RDNative;
+   c. remove or change its name, version, copyright or licence notices, or present it as your own work or as part of
+      another project;
+   d. decompile or take apart RDNative, except where the law or section 4 allows it;
+   e. have another program, launcher or installer download or install RDNative for its users. A plain link to the
+      official download page is fine.
+   A permission counts only if SonicRaT gives it in writing and it names the project. It covers only what it says, and
+   does not pass to forks or other projects.
+
+4. THIRD-PARTY SOFTWARE COMES FIRST
+   Nothing in this licence takes away or limits a right that a third-party licence gives you in that software, such as
+   the right to copy, change, pass on or take it apart. If this licence and a third-party licence disagree about that
+   software, the third-party licence applies.
+   vkd3d-proton (d3d12.dll and d3d12core.dll in the folder RDNative) is under the GNU LGPL. You may replace these files
+   with your own version, and you may take RDNative apart as far as that is needed to find faults in such a version.
+
+5. ENDING
+   Your permission ends if you break these terms. Your rights in the third-party software do not end with it.
+
+6. NO WARRANTY
+   RDNative is provided "as is", without warranty of any kind. As far as the law allows, SonicRaT is not liable for any
+   damage that comes from using it or from not being able to use it.
+
+7. NAME
+   This licence gives no right to use the names "RDNative" or "SonicRaT" for another product. You may of course name
+   them when you write about RDNative or link to it.

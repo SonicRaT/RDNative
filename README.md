@@ -10,7 +10,7 @@ It is used by one game folder at a time, on top of the AMD driver that is instal
 
 | | |
 |---|---|
-| Card | Radeon RX 5000 series. Tested on the RX 5700 XT only |
+| Card | Radeon RX 5000 series. Tested on the RX 5700 XT and, by one tester, the RX 5600 XT |
 | AMD driver | 26.12.1 (32.0.21045.35002) or 26.11.2 (32.0.21045.29003) |
 | Games | Tested with one game only |
 

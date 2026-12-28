@@ -3,16 +3,21 @@ THIRD-PARTY NOTICES for RDNative
 This package contains software by other people. It stays under the licences named here, and LICENSE.txt of RDNative
 does not limit any right that those licences give you.
 
-A. Third-party files, not changed by us. Their licence texts are in the folder "licences".
+A. Third-party files. DXVK is not changed by us. vkd3d-proton is changed, see below. Their licence texts are in the
+   folder "licences".
    Their complete source for this release: vkd3d-proton-source.tar.gz on the same download page (LGPL).
 
   RDNative\d3d12.dll, RDNative\d3d12core.dll: vkd3d-proton, GNU LGPL 2.1 or later
     Source: https://github.com/HansKristian-Work/vkd3d-proton, commit f5210c14b390d2d8000f5d234a3e4d97b3e6d415
     Contains dxil-spirv and dxbc-spirv (MIT), and headers by the Khronos Group (MIT, Apache 2.0)
+    Changed by SonicRaT on 27 December 2026, under the same licence: GPU upload heaps with a small ReBAR window, and a
+    lock released twice when a memory budget was full. CHANGES-RDNative.txt in the source archive names the files.
   RDNative\dxgi.dll, RDNative\d3d11.dll: DXVK, zlib licence
     Source: https://github.com/doitsujin/dxvk, commit 104cf5c72298db77b12e86bb5159b1b6c077c1dc
     Contains dxbc-spirv and libdisplay-info (MIT), a header of OpenVR (BSD), and headers by the Khronos Group
   All four contain parts of the MinGW-w64 runtime.
+  d3d12.dll and d3d12core.dll were built by SonicRaT with llvm-mingw and also contain parts of the LLVM runtime
+  libraries (Apache 2.0 with LLVM exceptions).
 
 B. Third-party software inside RDNative\vulkan_radeon.dll. The licence texts are below.
 

@@ -8,8 +8,8 @@ What is in this package
                              rdnative-check.exe, vulkan-1.dll, amdxc64.dll
   Built from both            RDNative\vulkan_radeon.dll: Mesa 3D, its Windows backend and DirectMesh, with changes and
                              additions by SonicRaT
-  Third-party, not changed   RDNative\d3d12.dll, RDNative\d3d12core.dll (vkd3d-proton)
-                             RDNative\dxgi.dll, RDNative\d3d11.dll (DXVK)
+  Third-party, changed       RDNative\d3d12.dll, RDNative\d3d12core.dll (vkd3d-proton)
+  Third-party, not changed   RDNative\dxgi.dll, RDNative\d3d11.dll (DXVK)
 The third-party software remains the copyright of its authors. Our thanks to them. See THIRD-PARTY-NOTICES.txt.
 
 What is not in this package
